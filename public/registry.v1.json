@@ -1,17 +1,17 @@
 {
  "schema": "incident-registry/v1",
- "data_version": "20261127",
- "as_of": "2026-11-27",
+ "data_version": "20261203",
+ "as_of": "2026-12-03",
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 316,
+  "cases": 336,
   "milestones": 10,
   "by_role": {
-   "none": 200,
-   "ai_direct": 46,
-   "ai_around": 36,
-   "ai_found": 34
+   "none": 208,
+   "ai_direct": 54,
+   "ai_around": 39,
+   "ai_found": 35
   }
  },
  "roles": {
@@ -2456,6 +2456,18 @@
    "second_source_url": "https://lists.freebsd.org/pipermail/cvs-src/2005-June/047394.html"
   },
   {
+   "date": "2026-04-29",
+   "organisation_system": "SAP npm packages (mbt and @cap-js)",
+   "type": "supply_chain",
+   "what_happened": "Malicious versions of four SAP npm packages were published: mbt@1.2.48, @cap-js/db-service@2.10.1, @cap-js/postgres@2.2.2 and @cap-js/sqlite@2.2.2. A preinstall hook ran setup.mjs, which fetched a Bun binary and stole credentials.",
+   "impact": "The packages have more than 550,000 downloads a week; the malicious versions were live for 2 to 4 hours, per Onapsis as reported by heise. Taken: SSH keys, cloud, Kubernetes, GitHub and npm tokens, and crypto wallets, sent out through GitHub.",
+   "cause": "Malicious preinstall hook in published package versions. heise reports the attack is attributed to TeamPCP.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://heise.de/-11281020",
+   "second_source_url": ""
+  },
+  {
    "date": "2026-05",
    "organisation_system": "Unnamed financially motivated actor (GTG-50020)",
    "type": "breach",
@@ -2924,6 +2936,18 @@
    "second_source_url": "https://thehackernews.com/2026/11/hackers-compromise-24-check-point.html"
   },
   {
+   "date": "2026-10-17",
+   "organisation_system": "Vapor Panda campaign with the ARTEX AI framework (CrowdStrike)",
+   "type": "attack",
+   "what_happened": "CrowdStrike reported that the adversary it tracks as Vapor Panda used ARTEX AI agents to scale a global intrusion campaign from 17 Oct 2026 against more than 200 organisations in at least 14 countries. CrowdStrike published the report on 29 Oct 2026.",
+   "impact": "Post-exploitation activity confirmed at nine organisations, among them telecoms in the US, Belgium and the Philippines, with the BLOODALCHEMY backdoor. About 1.4 billion input tokens in one intrusion, per CrowdStrike.",
+   "cause": "ARTEX agents driven primarily by DeepSeek plus a second commercial LLM, per CrowdStrike.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/",
+   "second_source_url": ""
+  },
+  {
    "date": "2026-10-18",
    "organisation_system": "Monex Securities (Japan)",
    "type": "breach",
@@ -3140,6 +3164,18 @@
    "second_source_url": "https://grow.cleverbridge.com/incident-update"
   },
   {
+   "date": "2026-11-04",
+   "organisation_system": "Credit Mutuel Arkea (France)",
+   "type": "attack",
+   "what_happened": "Attackers took money from the bank's own account through a service provider's platform and converted it to crypto (USDC and USDT). The bank disclosed the theft on 4 Nov 2026.",
+   "impact": "Up to 118 million euros ($133 million), per blockchain investigator ZachXBT; the bank confirmed only the order of magnitude. Customer assets were not affected, the bank said.",
+   "cause": "Access through a third-party service provider's platform, which was not named.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.bleepingcomputer.com/news/security/hackers-pull-off-133-million-french-bank-heist-via-service-provider/",
+   "second_source_url": ""
+  },
+  {
    "date": "2026-11-05",
    "organisation_system": "NTT Docomo 5G SA network (Japan)",
    "type": "outage",
@@ -3332,6 +3368,18 @@
    "second_source_url": ""
   },
   {
+   "date": "2026-11-13",
+   "organisation_system": "PLAID KARTE (customer analytics platform)",
+   "type": "supply_chain",
+   "what_happened": "On 13 November PLAID detected unauthorized access to KARTE and suspended the service. Its 20 November investigation said a flaw in a public data path was used to steal credentials and read client data, including data of former clients that its terms said should have been deleted.",
+   "impact": "Linked data at 570 companies, end-user analytics at 487, cache data at up to 409, and integration credentials at 754. The four counts overlap. Peach said up to 9.44 million of its own records remained and leaked. New Balance Japan said up to 3.74 million records.",
+   "cause": "A vulnerability in a public data-retrieval path, then stolen credentials. PLAID said former clients' data was kept because of failures in manual handling.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://pdf.irpocket.com/C4165/xoA3/Laiu/rVla/bQS9.pdf",
+   "second_source_url": "https://www.flypeach.com/application/files/6117/9567/2812/20261126_INFO_EN.pdf"
+  },
+  {
    "date": "2026-11-14",
    "organisation_system": "LaLiga (fan services platform)",
    "type": "breach",
@@ -3461,6 +3509,18 @@
    "ai_link": "none",
    "evidence": "confirmed",
    "source_url": "https://www.businessinsurance.com/jpmorgan-visa-mastercard-say-third-party-vendors-targeted-in-cyberattack/",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-16",
+   "organisation_system": "Anthropic (several Claude models)",
+   "type": "outage",
+   "what_happened": "Requests to several Claude models returned elevated errors until Anthropic fixed the issue.",
+   "impact": "Components: claude.ai, Claude API, Claude Code, Claude Cowork. No user counts given. Anthropic gives the impact as 07:32 to 08:45 UTC.",
+   "cause": "Not stated.",
+   "ai_link": "ai_around",
+   "evidence": "confirmed",
+   "source_url": "https://status.claude.com/incidents/r1b4f9bbnsx1",
    "second_source_url": ""
   },
   {
@@ -3740,16 +3800,28 @@
    "second_source_url": "https://hackread.com/usda-cyber-incident-disrupts-farmer-payments/"
   },
   {
+   "date": "2026-11-20",
+   "organisation_system": "Peach Aviation (Cuenote FC mail service)",
+   "type": "breach",
+   "what_happened": "Peach said a separate unauthorized access, at Yumirulink's Cuenote FC mail service, exposed customer records. Nikkei reported Peach's count as 8,997,106.",
+   "impact": "8,997,106 records. Nikkei describes them as names and contact details from the mail service, a different supplier from KARTE.",
+   "cause": "Unauthorized access at the mail vendor. The Nikkei report does not describe the method.",
+   "ai_link": "none",
+   "evidence": "reported",
+   "source_url": "https://www.nikkei.com/article/DGXZQOUF269W50W6A121C2000000/",
+   "second_source_url": ""
+  },
+  {
    "date": "2026-11-23",
    "organisation_system": "Turnitin (customer-facing systems)",
    "type": "attack",
-   "what_happened": "Turnitin disclosed that it recently identified unauthorized activity involving certain customer-facing systems. It activated its incident response plan, brought in outside cybersecurity specialists and notified law enforcement and regulators. The company says its systems are fully operational and safe to use.",
+   "what_happened": "Turnitin disclosed that it recently identified unauthorized activity involving certain customer-facing systems. It activated its incident response plan, brought in outside cybersecurity specialists and notified law enforcement and regulators. The company says its systems are fully operational and safe to use. On 30 November its chief executive said names and email addresses of users may have been exposed, and that it saw no sign student submissions were accessed. The access ran from 1 October to 23 November.",
    "impact": "Not disclosed. Turnitin has not said whether any data was accessed or stolen, when the activity happened, or how many people were affected. It says the affected systems do not collect government ID credentials or institutional financial information. University of Colorado Boulder said it had no indication its data was exposed.",
    "cause": "Not stated.",
    "ai_link": "none",
    "evidence": "confirmed",
    "source_url": "https://www.bleepingcomputer.com/news/security/turnitin-discloses-cyberattack-affecting-customer-facing-systems/",
-   "second_source_url": "https://www.securityweek.com/plagiarism-checker-turnitin-investigating-cyberattack/"
+   "second_source_url": "https://www.bbc.com/news/articles/cw3dg0v82dz3o"
   },
   {
    "date": "2026-11-23",
@@ -3785,6 +3857,30 @@
    "ai_link": "ai_around",
    "evidence": "confirmed",
    "source_url": "https://status.claude.com/incidents/yzs0s90d8fm8",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-23",
+   "organisation_system": "Allstate (website and app)",
+   "type": "outage",
+   "what_happened": "The US insurer's website and app had a multi-day outage before Thanksgiving: customers could not log in, see their policies, file claims or pay.",
+   "impact": "About 48 hours of restricted access, per TechCrunch. Allstate said customers would not be charged late fees.",
+   "cause": "Not stated.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-23",
+   "organisation_system": "Todoist (production systems)",
+   "type": "breach",
+   "what_happened": "Todoist said an attacker used a stolen version-control credential on 22 and 23 November to change automated workflows in three repositories, reach production, and download account records.",
+   "impact": "Email addresses, account creation dates and legacy salted SHA-1 password hashes for about 6% of users. Much smaller shares lost API or Slack tokens, task text that matched a search for credentials, or Outlook message previews.",
+   "cause": "A stolen version-control credential. Todoist says it has not established how the credential was first taken.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.todoist.com/help/todoist/get-started/security-incident-in-november-2026-cG0EIACNU",
    "second_source_url": ""
   },
   {
@@ -3954,6 +4050,150 @@
    "evidence": "reported",
    "source_url": "https://www.cnbc.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform.html",
    "second_source_url": "https://www.nbcnews.com/news/us-news/hackers-attack-penetrate-air-forces-computing-platform-rcna611559"
+  },
+  {
+   "date": "2026-11-27",
+   "organisation_system": "Anthropic (one Claude model)",
+   "type": "outage",
+   "what_happened": "Requests to one Claude model returned elevated errors. Anthropic deployed a fix and then resolved the incident.",
+   "impact": "Components: claude.ai, Claude API, Claude Code, Claude Cowork. No user counts given. Anthropic gives the impact as 10:20 to 10:40 UTC.",
+   "cause": "Not stated.",
+   "ai_link": "ai_around",
+   "evidence": "confirmed",
+   "source_url": "https://status.claude.com/incidents/0x1yvzkfmmxj",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-27",
+   "organisation_system": "Kinatico Cited (legacy identity product)",
+   "type": "breach",
+   "what_happened": "Kinatico told the ASX that limited external activity by an AI agent reached Cited, a legacy product, which it took offline.",
+   "impact": "Personal details of 320 people: fuller identity records for 13, passport or licence numbers as well for 19, and contact details for 288. No document scans, cards or bank details.",
+   "cause": "The company described external AI-agent activity. It did not describe the entry point.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://www.marketindex.com.au/data-api/api/v1/announcements/XASX:KYP:6A1357503/pdf/inline/kinatico-response-to-cyber-incident",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-27",
+   "organisation_system": "College Board (account creation and CSS Profile)",
+   "type": "breach",
+   "what_happened": "College Board said unauthorized activity reached the systems used to create accounts and to submit CSS Profile financial-aid applications. Its preliminary assessment is that sophisticated AI tools were used.",
+   "impact": "Names and email addresses for a subset of users, and some password resets. It said it found no evidence that test scores or test content were reached. New accounts and CSS Profile were taken offline. It gave no count.",
+   "cause": "College Board's preliminary assessment names sophisticated AI tools. A spokesperson told NPR the incident has the markings of ARTEX.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://newsroom.collegeboard.org/securityupdate",
+   "second_source_url": "https://www.npr.org/2026/11/29/nx-s1-6057155/college-board-hackers-ai-access-student-accounts"
+  },
+  {
+   "date": "2026-11-27",
+   "organisation_system": "UK Department for Work and Pensions (online benefit and pension services)",
+   "type": "attack",
+   "what_happened": "The department took online benefit and pension services offline after a cyber attack. On 30 November the prime minister told MPs the attack was enabled by AI, citing its speed and nature.",
+   "impact": "New claims and online updates were blocked. Regular payments continued, about 2.5 million a day. He said there was no evidence at that point that personal data had been taken.",
+   "cause": "An attempt to gain unauthorized access. The prime minister said it was enabled by AI tools. The entry point was not described.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://www.theguardian.com/technology/2026/nov/30/dwp-hack-ai-andy-burnham",
+   "second_source_url": "https://www.gov.uk/government/news/temporary-disruption-to-some-dwp-online-services"
+  },
+  {
+   "date": "2026-11-28",
+   "organisation_system": "Cloudflare (account emails)",
+   "type": "outage",
+   "what_happened": "Cloudflare had a delay in its ability to send emails, including password reset and multi-factor authentication token emails.",
+   "impact": "Cloudflare rated it critical in its status feed. Affected component: Dashboard. No user counts given. From 07:21 to 09:23 UTC.",
+   "cause": "Not stated.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.cloudflarestatus.com/incidents/27xnfvjy0n6j",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-29",
+   "organisation_system": "Flemish recycling parks (service provider)",
+   "type": "breach",
+   "what_happened": "Secutec and SOCRadar reported that personal data of people registered at Flemish recycling parks was stolen from a service provider's server, and that an AI agent was used. The municipalities' own systems were not breached.",
+   "impact": "1.2 million people across 82 municipalities at the first count. Secutec later said more than 120 municipalities. Fields included names, addresses, dates of birth, national register numbers, identity card numbers and IBANs.",
+   "cause": "An inadequately secured server at the service provider. The AI-agent claim is the security firms'. The Brussels Times said authorities had not confirmed it on 29 November.",
+   "ai_link": "ai_direct",
+   "evidence": "reported",
+   "source_url": "https://www.brusselstimes.com/2428750/flemish-municipalities-urge-authorities-for-information-on-cyberattacks",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-29",
+   "organisation_system": "JERA (a system the company uses)",
+   "type": "breach",
+   "what_happened": "JERA said unauthorized access to a system it uses, confirmed at about 23:00 on 28 November, took 428 items of company information outside. A notice the next day said some email addresses and business-partner information may be included.",
+   "impact": "428 items. No effect on power plants or electricity supply, the company said. It said no leak of credit-card or personal financial-transaction data had been confirmed.",
+   "cause": "Not stated. JERA did not say whether the system is its own or a vendor's.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.jera.co.jp/news/notice/20261129_2615",
+   "second_source_url": "https://www.jera.co.jp/news/notice/20261130_2616"
+  },
+  {
+   "date": "2026-11-30",
+   "organisation_system": "OpenAI (ChatGPT)",
+   "type": "outage",
+   "what_happened": "Users of ChatGPT saw elevated errors in conversations, ChatGPT Work and voice mode.",
+   "impact": "OpenAI rated it a partial outage. Components: Conversations, ChatGPT Work, Voice mode. Duration 52 minutes, per the status page. No user counts given.",
+   "cause": "Not stated.",
+   "ai_link": "ai_around",
+   "evidence": "confirmed",
+   "source_url": "https://status.openai.com/incidents/01M8Q3A3E2TK4QGQPWT2TBS7YZ",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-30",
+   "organisation_system": "Rejetto HTTP File Server (CVE-2026-61500)",
+   "type": "vulnerability",
+   "what_happened": "HFS 3.0.0 to 3.2.0 signed sessions with a key generated by Math.random(), so an attacker could forge an administrator session cookie (CVSS 9.3). Fixed in 3.2.1 on 13 Jul 2026. CISA added it to KEV on 30 Nov 2026.",
+   "impact": "Exploitation seen from 2 Oct 2026, per VulnCheck as reported by Security Affairs. No victim count given.",
+   "cause": "Predictable session signing key. Found by Horizon3.ai with an Anthropic model under Project Glasswing.",
+   "ai_link": "ai_found",
+   "evidence": "confirmed",
+   "source_url": "https://securityaffairs.com/200444/ai/anthropic-mythos-found-a-bug-in-rejetto-hfs-attackers-are-now-exploiting-it.html",
+   "second_source_url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "date": "2026-11-30",
+   "organisation_system": "Global Affairs Canada NEXCOL (export permits)",
+   "type": "breach",
+   "what_happened": "Global Affairs Canada said it learned on 25 November of a breach of NEXCOL, the system used for export permits. The foreign minister said the activity appears to come from malicious actors using AI-enabled tools.",
+   "impact": "The system was restored on 28 November. The minister's office later told the BBC that nearly 125,000 files and about 4,600 people or organisations were affected.",
+   "cause": "Unauthorized activity the minister assessed as the work of actors using AI-enabled tools. The entry point was not described.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://www.canada.ca/en/global-affairs/news/2026/11/statement-by-minister-of-foreign-affairs-on-cyber-security-breach.html",
+   "second_source_url": "https://www.bbc.com/news/articles/cqpv9dyxm4e3o"
+  },
+  {
+   "date": "2026-11-30",
+   "organisation_system": "Bank of Ghana (withdrawal limits after attacks on financial providers)",
+   "type": "attack",
+   "what_happened": "The Bank of Ghana limited cash and mobile-money withdrawals after cyber attacks on financial service providers over the weekend of 28 and 29 November. The authorities believe the attacks were an agent swarm of AI agents.",
+   "impact": "Digital payments were disrupted. The central bank said no customers' money had been tampered with. It gave no count of institutions or people.",
+   "cause": "The central bank and the cyber authority described an agent swarm. The BBC report does not name a tool.",
+   "ai_link": "ai_direct",
+   "evidence": "reported",
+   "source_url": "https://www.bbc.com/news/articles/ckj05e7gzq6go",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-11-30",
+   "organisation_system": "CISA alert on agentic offensive frameworks",
+   "type": "attack",
+   "what_happened": "CISA said that, as of November 2026, it had responded to numerous incidents in which attackers used agentic offensive frameworks, naming ARTEX, Cairn, PentAGI, HexStrike and Cyber Strike AI.",
+   "impact": "US federal civilian agencies, state and local governments, and critical infrastructure. No named victims and no count. CISA said the techniques are unchanged and the speed and scale are not.",
+   "cause": "LLM-driven frameworks used to automate stages of an intrusion.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+   "second_source_url": ""
   }
  ]
 }
