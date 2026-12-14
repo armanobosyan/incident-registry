@@ -1,15 +1,15 @@
 {
  "schema": "incident-registry/v1",
- "data_version": "20261212",
- "as_of": "2026-12-12",
+ "data_version": "20261214",
+ "as_of": "2026-12-14",
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 345,
+  "cases": 346,
   "milestones": 10,
   "by_role": {
-   "none": 215,
-   "ai_direct": 56,
+   "none": 217,
+   "ai_direct": 55,
    "ai_around": 39,
    "ai_found": 35
   }
@@ -3160,8 +3160,8 @@
    "cause": "Not stated. Cleverbridge has not said how attackers got in or how long they stayed.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/",
-   "second_source_url": "https://grow.cleverbridge.com/incident-update"
+   "source_url": "https://grow.cleverbridge.com/incident-update",
+   "second_source_url": "https://www.bleepingcomputer.com/news/security/cleverbridge-warns-hackers-stole-credit-card-numbers-cvvs-in-data-breach/"
   },
   {
    "date": "2026-11-04",
@@ -3388,8 +3388,8 @@
    "cause": "Not stated.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/",
-   "second_source_url": "https://www.laliga.com/noticias/laliga-ha-sido-victima-de-un-ciberataque-que-ha-afectado-a-datos-personales-de-aficionados"
+   "source_url": "https://www.laliga.com/noticias/laliga-ha-sido-victima-de-un-ciberataque-que-ha-afectado-a-datos-personales-de-aficionados",
+   "second_source_url": "https://www.bleepingcomputer.com/news/security/spanish-laliga-confirms-hackers-stole-soccer-fans-personal-data/"
   },
   {
    "date": "2026-11-15",
@@ -3617,7 +3617,7 @@
    "ai_link": "none",
    "evidence": "confirmed",
    "source_url": "https://equinor.com/news/20261711-equinor-detected-cyber-attack",
-   "second_source_url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
+   "second_source_url": ""
   },
   {
    "date": "2026-11-18",
@@ -3772,8 +3772,8 @@
    "cause": "The company says the breach resulted from 'advanced technologies such as AI', with no detail on the initial access method or attack chain.",
    "ai_link": "ai_direct",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/",
-   "second_source_url": "https://www.kepco.co.kr/home/media/newsroom/pr/boardView.do?boardMngNo=15&boardNo=3197"
+   "source_url": "https://www.kepco.co.kr/home/media/newsroom/pr/boardView.do?boardMngNo=15&boardNo=3197",
+   "second_source_url": "https://www.bleepingcomputer.com/news/security/south-koreas-power-giant-kepco-confirms-data-breach-impacting-15-million/"
   },
   {
    "date": "2026-11-20",
@@ -3784,8 +3784,8 @@
    "cause": "Not stated.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/",
-   "second_source_url": "https://www.mcdonalds.co.jp/company/info/261120a/"
+   "source_url": "https://www.mcdonalds.co.jp/company/info/261120a/",
+   "second_source_url": "https://www.bleepingcomputer.com/news/security/mcdonalds-japan-data-breach-exposes-customer-location-information/"
   },
   {
    "date": "2026-11-20",
@@ -4199,25 +4199,13 @@
    "date": "2026-12-03",
    "organisation_system": "DoorDash",
    "type": "breach",
-   "what_happened": "DoorDash said it found unauthorized activity in November and shut it down. It says the attackers used automated AI tools to exploit a vulnerability. They probed the systems from 22 October to 25 November 2026.",
+   "what_happened": "DoorDash said it discovered in November 2026 that unauthorized actors used automated AI tools to reach information about its users. It shut the access down and patched the affected systems.",
    "impact": "DoorDash has not given a count. Have I Been Pwned later received 273.9 million unique email addresses it says come from this breach. Exposed contact data includes names, email addresses, phone numbers and delivery addresses. A small set of couriers also lost delivery counts and some referral amounts. DoorDash says passwords, full bank details and payment cards were not exposed.",
    "cause": "DoorDash says automated AI tools exploited a vulnerability. It has not named the flaw.",
    "ai_link": "ai_direct",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/",
+   "source_url": "https://help.doordash.com/en-us/consumers/article/november-2026-security-incident",
    "second_source_url": "https://haveibeenpwned.com/Breach/DoorDash2026"
-  },
-  {
-   "date": "2026-12-03",
-   "organisation_system": "APEXX (Ryanair payments)",
-   "type": "breach",
-   "what_happened": "Ryanair said an unauthorized party accessed its payment provider APEXX's database on or around 3 December 2026. Ryanair says its own IT systems were not affected. APEXX says the incident was contained and its services kept running.",
-   "impact": "About 500,000 Ryanair passengers: names, contact details and flight booking references. Ryanair says no payment information was compromised. It suspended payment processing through APEXX and restricted online changes to the affected bookings.",
-   "cause": "Unauthorized access to APEXX's database. The method is not described.",
-   "ai_link": "none",
-   "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/",
-   "second_source_url": ""
   },
   {
    "date": "2026-12-04",
@@ -4228,8 +4216,20 @@
    "cause": "Not stated.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/",
+   "source_url": "https://www.listcorp.com/asx/wow/woolworths-group/news/woolworths-group-investigating-cyber-security-incident-3447676.html",
    "second_source_url": "https://www.theguardian.com/business/2026/dec/07/hacked-personal-data-woolworths-customers-offered-for-sale-on-dark-web-ntwnfb"
+  },
+  {
+   "date": "2026-12-04",
+   "organisation_system": "Greece Ministry of Digital Governance",
+   "type": "attack",
+   "what_happened": "Greece's Digital Governance Ministry said a cyberattack on the General Secretariat for Information Systems became public on 4 December 2026. Minister Dimitris Papastergiou said there was no evidence of a data leak and that the attackers had not taken public services offline.",
+   "impact": "Tax and government services that use a TAXISnet login were scheduled offline from 23:00 on 11 December to 02:00 on 12 December for an upgrade. No victim count.",
+   "cause": "A burst of intrusion attempts. The minister likened the pattern to AI tools and gave no further detail.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.ekathimerini.com/economy/1324087/overnight-outage-planned-for-tax-and-government-services-amid-cyberattack/",
+   "second_source_url": "https://www.ekathimerini.com/in-depth/society-in-depth/1323707/official-says-cyberattack-alarm-not-yet-over/"
   },
   {
    "date": "2026-12-08",
@@ -4240,68 +4240,80 @@
    "cause": "Not stated.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/",
-   "second_source_url": "https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident"
+   "source_url": "https://newsroom.auspost.com.au/australia-post-statement-regarding-cyber-security-incident",
+   "second_source_url": "https://www.bleepingcomputer.com/news/security/australia-post-discloses-data-breach-affecting-5-million-customers/"
   },
   {
    "date": "2026-12-08",
    "organisation_system": "Woolworths (online shopping)",
    "type": "outage",
-   "what_happened": "A day after further unauthorised activity, Woolworths shut its online business. The chief executive said there was no timeline for bringing online shopping back. Stores stayed open.",
-   "impact": "Online shopping, Big W, Milkrun, Everyday Rewards and BWS were affected. Some distribution centres moved to manual procedures. The company said shelves stayed stocked.",
+   "what_happened": "Woolworths shut online shopping after further unauthorised activity. On 14 December it said stores were open and online shopping was still closed.",
+   "impact": "From 8 to 13 December group sales were down about 180 million Australian dollars, about 140 million of that in Australian food. Online shopping, Big W, Milkrun, Everyday Rewards and BWS were affected. The largest supply gaps were in South East Queensland, Adelaide and metropolitan Melbourne.",
    "cause": "The company described further unauthorised activity by criminals. It did not describe the entry point.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o",
-   "second_source_url": "https://www.theguardian.com/technology/2026/dec/11/woolworths-cyber-attack-greater-than-reported-internal-documents-staff"
-  },
-  {
-   "date": "2026-12-09",
-   "organisation_system": "Greece Ministry of Digital Governance",
-   "type": "attack",
-   "what_happened": "Greece's Ministry of Digital Governance said that on 9 December it recorded 20,000 intrusion attempts from 1,300 computers in 15 minutes. The minister said the pattern resembles activity that uses artificial intelligence tools. The ministry said it had found no evidence of a data leak.",
-   "impact": "Some government services were to be unavailable on 12 December for a few hours while defences were upgraded. No victim count.",
-   "cause": "A burst of intrusion attempts. The minister likened the pattern to AI tools and gave no further detail.",
-   "ai_link": "ai_direct",
-   "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "second_source_url": ""
+   "source_url": "https://www.listcorp.com/asx/wow/woolworths-group/news/further-update-on-criminal-cyber-incidents-3451283.html",
+   "second_source_url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
   },
   {
    "date": "2026-12-09",
    "organisation_system": "Logitech Harmony (cloud)",
    "type": "outage",
-   "what_happened": "Harmony universal remotes stopped working when Logitech took the Harmony cloud offline. Logitech said it did so for security maintenance and expected the service back within 24 hours of its statement on 11 December.",
-   "impact": "Customers could not use Harmony remotes or the mobile app against the cloud from 9 December. No user count given.",
+   "what_happened": "Logitech's status page says Harmony cloud services were down from 9 December 2026 for urgent system maintenance. It marked the incident resolved on 11 December at 19:19 PST.",
+   "impact": "Remote setup, the Harmony mobile app, and Alexa and Google Assistant links were unavailable. No user count. The status page does not describe an intrusion.",
    "cause": "Logitech says security maintenance. It has not described an intrusion.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/",
-   "second_source_url": ""
+   "source_url": "https://status.logitech.com/incidents/fl531xycv6v2",
+   "second_source_url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
   },
   {
    "date": "2026-12-10",
    "organisation_system": "Nestle",
    "type": "breach",
-   "what_happened": "Nestle confirmed that attackers accessed information on employees, consumers and business partners. It said it was containing the incident with outside specialists. On 8 December it had said it was investigating after two extortion groups claimed a breach.",
-   "impact": "The company has not given a count. One group claimed 51 GB and 360,000 files. Another published an archive it said held 987,400 directory records. Nestle has not confirmed those figures.",
+   "what_happened": "Nestle said it found unauthorized third-party access to some company data, including information on employees and certain consumer and partner data. It said operations were not affected.",
+   "impact": "The company has not given a count. Groups claiming the breach have posted figures Nestle has not confirmed: 51 GB and about 360,000 files, and about 987,400 directory records.",
    "cause": "Not stated by Nestle.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/",
+   "source_url": "https://www.nestle.com/media/news/cyber-security-incident-december-2026",
+   "second_source_url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
+  },
+  {
+   "date": "2026-12-11",
+   "organisation_system": "APEXX (Ryanair payments)",
+   "type": "breach",
+   "what_happened": "Ryanair said a breach at payment provider APEXX exposed passenger data. Ryanair says its own IT systems were not affected.",
+   "impact": "About 500,000 Ryanair passengers: names, contact details and booking references. Ryanair says no payment information was exposed. It stopped payment processing through APEXX while the incident was open.",
+   "cause": "Unauthorized access to APEXX's database. The method is not described.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.theguardian.com/business/2026/dec/11/ryanair-data-breach-exposes-details-of-half-a-million-passengers",
+   "second_source_url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/"
+  },
+  {
+   "date": "2026-12-11",
+   "organisation_system": "Jet2 (APEXX payments)",
+   "type": "breach",
+   "what_happened": "Jet2 said about 75,000 of its customers were caught in the same breach at payment provider APEXX.",
+   "impact": "About 75,000 customers. Jet2 said payment details were accessed for 23 of them.",
+   "cause": "",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.reuters.com/legal/litigation/ryanair-says-third-party-data-breach-affected-about-500000-customers-personal-2026-12-11/",
    "second_source_url": ""
   },
   {
    "date": "2026-12-11",
    "organisation_system": "Czech Ministry of the Interior",
    "type": "outage",
-   "what_happened": "The ministry took IT systems offline after a cyberattack it called very serious and powerful. It said citizen services that depend on those systems would be unavailable on 11 December.",
-   "impact": "Population registration, identity cards, travel documents and driving licences were suspended. No count of people or records.",
+   "what_happened": "The Czech interior ministry said it detected an attack on 10 December 2026 and took connected systems offline on 11 December.",
+   "impact": "Population registration, identity cards, travel documents and driving licences stopped on 11 December. Minister Lubomir Metnar said those systems were restored on 12 December. The citizen portal and the eDoklady app came back later.",
    "cause": "Not stated beyond a cyberattack.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/",
-   "second_source_url": ""
+   "source_url": "https://www.e15.cz/domaci/ministerstvo-vnitra-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-ci-vydavani-dokladu-1438033",
+   "second_source_url": "https://denikn.cz/minuta/2288798/"
   }
  ]
 }
