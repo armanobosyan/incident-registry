@@ -5,10 +5,10 @@
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 346,
+  "cases": 347,
   "milestones": 10,
   "by_role": {
-   "none": 217,
+   "none": 218,
    "ai_direct": 55,
    "ai_around": 39,
    "ai_found": 35
@@ -4314,6 +4314,18 @@
    "evidence": "confirmed",
    "source_url": "https://www.e15.cz/domaci/ministerstvo-vnitra-po-kyberutoku-obnovilo-systemy-evidence-obyvatel-ci-vydavani-dokladu-1438033",
    "second_source_url": "https://denikn.cz/minuta/2288798/"
+  },
+  {
+   "date": "2026-12-13",
+   "organisation_system": "Microsoft Azure (Storage)",
+   "type": "outage",
+   "what_happened": "Microsoft said a subset of Azure Storage failed from about 17:20 UTC on 13 December 2026 until about 04:30 UTC on 14 December, in many regions.",
+   "impact": "Virtual machines and databases that depend on that storage, including Azure SQL and Cosmos DB, were disrupted. India's civil aviation minister said IndiGo cancelled 282 flights and about 51,000 passengers were affected. The airline offered a refund or a free change.",
+   "cause": "The Host Agent (RDAgent) was terminating or failing to start. Microsoft found signs of memory corruption and no evidence of a cyberattack.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://azure.status.microsoft/en-us/status/history",
+   "second_source_url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms"
   }
  ]
 }
