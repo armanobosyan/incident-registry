@@ -4319,7 +4319,7 @@
    "date": "2026-12-13",
    "organisation_system": "Microsoft Azure (Storage)",
    "type": "outage",
-   "what_happened": "Microsoft said a subset of Azure Storage failed from about 17:20 UTC on 13 December 2026 until about 04:30 UTC on 14 December, in many regions.",
+   "what_happened": "Microsoft said a subset of Azure Storage failed from about 17:20 UTC on 13 December 2026 until about 04:30 UTC on 14 December, in many regions. The Host Agent (RDAgent) was terminating or failing to start, with signs of memory corruption and no evidence of a cyberattack. India's civil aviation minister said IndiGo cancelled 282 flights and about 51,000 passengers were affected.",
    "impact": "Virtual machines and databases that depend on that storage, including Azure SQL and Cosmos DB, were disrupted. India's civil aviation minister said IndiGo cancelled 282 flights and about 51,000 passengers were affected. The airline offered a refund or a free change.",
    "cause": "The Host Agent (RDAgent) was terminating or failing to start. Microsoft found signs of memory corruption and no evidence of a cyberattack.",
    "ai_link": "none",
