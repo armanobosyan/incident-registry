@@ -3652,8 +3652,8 @@
    "cause": "Vulnerability in APIM Classic tiers; no CVE id given in the article.",
    "ai_link": "none",
    "evidence": "confirmed",
-   "source_url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/",
-   "second_source_url": ""
+   "source_url": "https://techcommunity.microsoft.com/blog/integrationsonazureblog/rotating-credentials-in-azure-api-management/4575478",
+   "second_source_url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
   },
   {
    "date": "2026-11-19",
