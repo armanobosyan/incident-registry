@@ -1,15 +1,15 @@
 {
  "schema": "incident-registry/v1",
- "data_version": "20261214",
- "as_of": "2026-12-14",
+ "data_version": "20261215",
+ "as_of": "2026-12-15",
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 347,
+  "cases": 350,
   "milestones": 10,
   "by_role": {
-   "none": 218,
-   "ai_direct": 55,
+   "none": 220,
+   "ai_direct": 56,
    "ai_around": 39,
    "ai_found": 35
   }
@@ -4268,6 +4268,18 @@
    "second_source_url": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google"
   },
   {
+   "date": "2026-12-09",
+   "organisation_system": "Microsoft IIS (NemesIIS)",
+   "type": "vulnerability",
+   "what_happened": "CISA said it added CVE-2026-142748, called NemesIIS, to its known-exploited catalog on 9 December 2026. It is a code-injection flaw in ASP.NET on IIS that can let an unauthenticated request run code. CISA updated the alert on 14 December. Microsoft said on 11 December that its threat intelligence analysts had directly observed attackers using ARTEX, an agentic offensive framework, in many of those attacks.",
+   "impact": "CISA did not give a victim count. It said exploitation could steal data and disrupt online services, and it told organisations to patch, restart and rotate ASP.NET machine keys.",
+   "cause": "Unauthenticated code injection in ASP.NET on .NET Framework. Microsoft said many of the attacks it reviewed used ARTEX.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "second_source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/"
+  },
+  {
    "date": "2026-12-10",
    "organisation_system": "Nestle",
    "type": "breach",
@@ -4326,6 +4338,30 @@
    "evidence": "confirmed",
    "source_url": "https://azure.status.microsoft/en-us/status/history",
    "second_source_url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms"
+  },
+  {
+   "date": "2026-12-14",
+   "organisation_system": "Meta (Instagram, Facebook, WhatsApp)",
+   "type": "outage",
+   "what_happened": "A Meta spokesperson told the BBC that a technical issue disrupted some services on 14 December 2026 and that Meta resolved it as quickly as it could. The BBC said reports ran from about 04:00 to 08:00 GMT, Downdetector had more than 30,000 reports shortly after 05:00 GMT, and some people could not reach Meta AI or the agent Muse. Reuters reported that Andy Stone, Meta's vice president of communications, said it was not a cyberattack.",
+   "impact": "Instagram, Facebook, WhatsApp, ads tools and WhatsApp Business were disrupted. The BBC did not give a user count from Meta. Downdetector's 30,000 figure is user reports, per the BBC.",
+   "cause": "A technical issue in an internal system, per Meta. Not described as a cyberattack.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.bbc.co.uk/news/articles/ckedq7xpxql7o",
+   "second_source_url": "https://www.reuters.com/technology/metas-instagram-facebook-whatsapp-down-thousands-us-users-downdetector-shows-2026-12-14/"
+  },
+  {
+   "date": "2026-12-14",
+   "organisation_system": "Microsoft Azure (DNS, West Europe)",
+   "type": "outage",
+   "what_happened": "Microsoft's Azure status page said a subset of customers had intermittent DNS failures from 10:55 to 16:00 UTC on 14 December 2026, primarily in West Europe, tracking ID JR7S-M18. It listed Azure DNS, Azure Front Door, Microsoft Entra ID and Microsoft Graph among affected services, and it did not describe a cyberattack. TechCrunch reported that Microsoft 365 Status said the same morning that the Azure Front Door routing layer in West Europe was keeping some people off Teams, SharePoint and OneDrive, under incident MO1591835.",
+   "impact": "DNS queries timed out for a subset of customers. Dependent services could fail to connect. Microsoft later said impact was mitigated at 16:00 UTC.",
+   "cause": "Some DNS resolver nodes serving West Europe became unhealthy. Microsoft said it was still looking at other contributing factors.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://azure.status.microsoft/en-us/status/history",
+   "second_source_url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
   }
  ]
 }
