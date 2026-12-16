@@ -1,15 +1,15 @@
 {
  "schema": "incident-registry/v1",
- "data_version": "20261215",
- "as_of": "2026-12-15",
+ "data_version": "20261216",
+ "as_of": "2026-12-16",
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 350,
+  "cases": 353,
   "milestones": 10,
   "by_role": {
-   "none": 220,
-   "ai_direct": 56,
+   "none": 221,
+   "ai_direct": 58,
    "ai_around": 39,
    "ai_found": 35
   }
@@ -3656,6 +3656,18 @@
    "second_source_url": "https://www.bleepingcomputer.com/news/security/microsoft-azure-flaw-exploited-to-steal-customers-api-credentials/"
   },
   {
+   "date": "2026-11-18",
+   "organisation_system": "MetLife (US Group Benefits portals)",
+   "type": "breach",
+   "what_happened": "MetLife said it identified a security event in its US Group Benefits portals on 18 November 2026. It later determined that certain data in those portals was exposed. It took some systems offline for less than a day, and it filed the account with the SEC on 15 December 2026.",
+   "impact": "MetLife has not given a count or named the fields. It says it is not aware of fraudulent or attempted misuse, and that the event did not affect its ability to meet obligations to customers. It does not expect a material financial impact.",
+   "cause": "Not stated. MetLife does not mention AI.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/1099219/000109921926000069/met-20261118.htm",
+   "second_source_url": "https://techcrunch.com/2026/12/15/metlife-confirms-data-breach-after-november-cyberattack/"
+  },
+  {
    "date": "2026-11-19",
    "organisation_system": "PHP (phpAfterShell, CVE-2026-126714, and six more critical flaws)",
    "type": "vulnerability",
@@ -3862,14 +3874,14 @@
   {
    "date": "2026-11-23",
    "organisation_system": "Allstate (website and app)",
-   "type": "outage",
-   "what_happened": "The US insurer's website and app had a multi-day outage before Thanksgiving: customers could not log in, see their policies, file claims or pay.",
-   "impact": "About 48 hours of restricted access, per TechCrunch. Allstate said customers would not be charged late fees.",
-   "cause": "Not stated.",
-   "ai_link": "none",
+   "type": "attack",
+   "what_happened": "Allstate said on 15 December 2026 that suspicious activity from 18 November 2026 was, it now believes, artificial intelligence-driven cyberattacks. It took applications offline. Customers could not log in, see policies, file claims or pay. CEO Tom Wilson told customers the company had been attacked almost continuously by artificial intelligence tools designed to break into or disable systems, and that the defense required rolling outages.",
+   "impact": "Allstate has not given a customer count or said whether data was taken. It said backup plans kept claims and customer service going, that it reversed late fees and reinstated expired policies, and that it would remediate further losses. It does not expect a material financial impact.",
+   "cause": "Allstate says artificial intelligence-driven cyberattacks. It has not described the entry point.",
+   "ai_link": "ai_direct",
    "evidence": "confirmed",
-   "source_url": "https://techcrunch.com/2026/11/25/allstate-suffers-multi-day-tech-outage-ahead-of-thanksgiving/",
-   "second_source_url": ""
+   "source_url": "https://www.allstate.com/serviceupdate",
+   "second_source_url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/"
   },
   {
    "date": "2026-11-23",
@@ -4196,6 +4208,18 @@
    "second_source_url": ""
   },
   {
+   "date": "2026-12-02",
+   "organisation_system": "DEUTZ SerDia (update channel)",
+   "type": "supply_chain",
+   "what_happened": "Microsoft said the updater for DEUTZ SerDia, software used to diagnose DEUTZ engines, delivered credential-stealing malware. The first files arrived at 19:00 UTC on 2 December 2026, and widespread distribution began at 01:00 UTC on 3 December. Microsoft said the actors breached the hosting service for the update channel, not deutz.com, and used an agentic offensive framework, possibly an ARTEX derivative.",
+   "impact": "Microsoft said more than a thousand devices at hundreds of enterprises were affected. It did not name them.",
+   "cause": "A compromised update host. Microsoft said the collection script was revised and sent again seven times in under two hours, a pace it called consistent with agentic tooling.",
+   "ai_link": "ai_direct",
+   "evidence": "reported",
+   "source_url": "https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/",
+   "second_source_url": "https://www.securityweek.com/supply-chain-attack-on-engine-manufacturer-impacts-hundreds-of-organizations/"
+  },
+  {
    "date": "2026-12-03",
    "organisation_system": "DoorDash",
    "type": "breach",
@@ -4362,6 +4386,18 @@
    "evidence": "confirmed",
    "source_url": "https://azure.status.microsoft/en-us/status/history",
    "second_source_url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
+  },
+  {
+   "date": "2026-12-15",
+   "organisation_system": "VMware vCenter (CVE-2026-123903)",
+   "type": "vulnerability",
+   "what_happened": "CISA said on 15 December 2026 that it added CVE-2026-123903 to its known-exploited catalog, based on evidence of active exploitation. Broadcom's 24 November advisory VMSA-2026-0011 describes an authentication bypass in vCenter's VMware Directory Service. Broadcom did not confirm the attacks. This is not CVE-2026-123890.",
+   "impact": "Broadcom rates it critical, CVSS 9.8. A malicious actor with network access may bypass authentication and reach the system. CISA set a federal remediation date of 18 December 2026. No victim count.",
+   "cause": "Authentication bypass in the VMware Directory Service, a different CVE from CVE-2026-123890.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+   "second_source_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
   }
  ]
 }
