@@ -1,14 +1,14 @@
 {
  "schema": "incident-registry/v1",
- "data_version": "20261216",
- "as_of": "2026-12-16",
+ "data_version": "20261218",
+ "as_of": "2026-12-18",
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 353,
+  "cases": 357,
   "milestones": 10,
   "by_role": {
-   "none": 221,
+   "none": 225,
    "ai_direct": 58,
    "ai_around": 39,
    "ai_found": 35
@@ -4316,6 +4316,30 @@
    "second_source_url": "https://www.bleepingcomputer.com/news/security/nestl-confirms-cyberattack-impacting-customer-partner-data/"
   },
   {
+   "date": "2026-12-10",
+   "organisation_system": "Chan Brothers (travel bookings)",
+   "type": "breach",
+   "what_happened": "Chan Brothers told CNA that it found unauthorised access on 10 December 2026 to a server run by a third-party provider for its booking systems. It said personal data of about 80,000 customers of Chan Brothers Travel and Chan's World Holidays was taken. The data may include passport details, email addresses and phone numbers, and about 5 percent of those customers held foreign passports. Chan Brothers said credit card and bank details were not involved. Singapore's Personal Data Protection Commission told CNA it is investigating.",
+   "impact": "Travel services kept running. Chan Brothers is notifying the affected customers. It gave no count of how many passport records were copied.",
+   "cause": "Unauthorised access to a third-party booking server. The entry method is not described.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.channelnewsasia.com/singapore/chan-brothers-80-thousand-customers-affected-data-breach-6719566",
+   "second_source_url": "https://www.straitstimes.com/singapore/chan-brothers-hit-by-data-breach-pdpc-probing-incident-which-potentially-exposed-customers-details"
+  },
+  {
+   "date": "2026-12-10",
+   "organisation_system": "US Department of Justice (legacy alert system)",
+   "type": "attack",
+   "what_happened": "The US Justice Department told Politico on 16 December 2026 that an incident affected a legacy system that was being decommissioned, that the system has been taken offline, and that there were no significant service disruptions. Gambit Security told Politico that files were copied on 10 December from a crisis alert system and that it believes those files include phone numbers and text messages. The department has not confirmed what was copied, or whether the attackers used AI tools.",
+   "impact": "The department said the system is offline and under investigation. It gave no count of people or files.",
+   "cause": "Not stated by the department. Gambit said the attackers used the NemesIIS flaw. The department has not confirmed that.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.politico.com/news/2026/12/16/doj-cyberattack-legacy-system-ai-microsoft-01216051",
+   "second_source_url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
+  },
+  {
    "date": "2026-12-11",
    "organisation_system": "APEXX (Ryanair payments)",
    "type": "breach",
@@ -4352,6 +4376,18 @@
    "second_source_url": "https://denikn.cz/minuta/2288798/"
   },
   {
+   "date": "2026-12-11",
+   "organisation_system": "Universal Store",
+   "type": "breach",
+   "what_happened": "Universal Store said it became aware on 11 December 2026 that an unauthorised party had reached a database of customer and team member information. Its customer notice says the customer fields identified so far are names, addresses, items ordered and the delivery phone number, and that the company does not store payment cards. It has notified the Office of the Australian Information Commissioner and the Australian Cyber Security Centre. Stores and the website kept trading.",
+   "impact": "No count of customers or team members. The company said it does not expect a material operational or financial impact.",
+   "cause": "Unauthorised access to a database. The entry method is not described.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.universalstore.com/pages/cyber-security-notice",
+   "second_source_url": "https://www.listcorp.com/asx/uni/universal-store-holdings-limited/news/uni-provides-update-on-data-breach-3452631.html"
+  },
+  {
    "date": "2026-12-13",
    "organisation_system": "Microsoft Azure (Storage)",
    "type": "outage",
@@ -4362,6 +4398,18 @@
    "evidence": "confirmed",
    "source_url": "https://azure.status.microsoft/en-us/status/history",
    "second_source_url": "https://economictimes.indiatimes.com/industry/transportation/airlines-/-aviation/indigo-flight-disruptions-civil-aviation-minister-reveals-how-microsoft-azure-outage-cancelled-282-flights-affected-51000-passengers/articleshow/136721082.cms"
+  },
+  {
+   "date": "2026-12-13",
+   "organisation_system": "Redis (development systems)",
+   "type": "breach",
+   "what_happened": "Redis said an attacker reached a service it uses to manage software test results on 13 December 2026 and later that day read stored credentials. On 14 December the attacker used compromised GitHub tokens to add malicious workflows to public and internal repositories and ran unauthorised code on build and test systems. Redis said the attacker retrieved 8.4 MB of backup data from 26 entry-level databases bought through third-party services, and that other tiers were not exposed. It said it has found no confirmed tampering of packages or container images, and it told people who install from packages.redis.io to replace the old signing key.",
+   "impact": "26 entry-level database backups, 8.4 MB. GitHub Actions was disabled across 208 repositories in Redis's incident inventory. Redis contacted the owners of the 26 databases.",
+   "cause": "A compromised access key on a test-results service, then compromised GitHub tokens. Redis has not said how the first access was gained.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://redis.io/blog/security-incident-redis-development-systems-122026/",
+   "second_source_url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
   },
   {
    "date": "2026-12-14",
