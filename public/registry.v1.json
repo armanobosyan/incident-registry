@@ -5,10 +5,10 @@
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 357,
+  "cases": 365,
   "milestones": 10,
   "by_role": {
-   "none": 225,
+   "none": 233,
    "ai_direct": 58,
    "ai_around": 39,
    "ai_found": 35
@@ -4340,6 +4340,18 @@
    "second_source_url": "https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/"
   },
   {
+   "date": "2026-12-10",
+   "organisation_system": "Hostelworld",
+   "type": "breach",
+   "what_happened": "Hostelworld told partner hostels, in an email published by Joshua Rogers, that on 10 December 2026 an unauthorised party exploited a Hostelworld IT weakness connected to guest bookings and that the weakness was closed within hours of being identified. It said the data was limited to the guest's name, email, phone number, the booking date and the property. It said passwords and payment details were not involved, and that it had told the Irish data protection authority. Hostelworld has not said how many guests were affected.",
+   "impact": "No guest count from Hostelworld. Guests later reported scam WhatsApp messages that used real booking details.",
+   "cause": "A weakness in Hostelworld's own booking systems. The company has not named the flaw.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://joshua.hu/hostelworld-confirms-hacked-data-breach",
+   "second_source_url": "https://www.techradar.com/pro/security/hostelworld-warns-users-a-data-breach-may-have-exposed-guest-booking-details"
+  },
+  {
    "date": "2026-12-11",
    "organisation_system": "APEXX (Ryanair payments)",
    "type": "breach",
@@ -4412,6 +4424,18 @@
    "second_source_url": "https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/"
   },
   {
+   "date": "2026-12-13",
+   "organisation_system": "Swee Lee",
+   "type": "breach",
+   "what_happened": "Swee Lee told customers, in an email seen by CNA, that a service provider alerted it on 11 December 2026 to possible unauthorised access and confirmed on 13 December that customer data had been downloaded. The data includes names, email addresses and phone numbers. Swee Lee said it has no indication that payment cards, bank details or account passwords were taken, and that it notified Singapore's Personal Data Protection Commission. It did not say how many customers or name the provider.",
+   "impact": "No customer count. The provider blocked the access. Swee Lee replaced the keys it uses to reach that provider.",
+   "cause": "Unauthorised access at a service provider. Swee Lee has asked the provider how it happened.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.channelnewsasia.com/singapore/swee-lee-singapore-music-data-breach-6719066",
+   "second_source_url": "https://www.straitstimes.com/singapore/swee-lee-hit-by-data-breach-says-no-indication-customers-payment-details-were-compromised"
+  },
+  {
    "date": "2026-12-14",
    "organisation_system": "Meta (Instagram, Facebook, WhatsApp)",
    "type": "outage",
@@ -4436,6 +4460,18 @@
    "second_source_url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/"
   },
   {
+   "date": "2026-12-14",
+   "organisation_system": "Origin Energy (1Bill)",
+   "type": "breach",
+   "what_happened": "Origin Energy said on 14 December 2026 that security testing found unauthorised access to customer systems at 1Bill, its household bill service, and that those systems were taken offline as a precaution. The company did not say how many people or which data were reached. It notified the Australian Cyber Security Centre. The same release said there was then no evidence of a specific threat to Origin's own systems.",
+   "impact": "1Bill's app and systems were taken offline. No count of customers.",
+   "cause": "Unauthorised access found during Origin's own security testing. The entry method is not described.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.insurancebusinessmag.com/au/news/cyber/origins-1bill-probes-customer-systems-breach-601042.aspx",
+   "second_source_url": "https://www.reuters.com/business/energy/australias-origin-energy-probes-second-cybersecurity-incident-week-2026-12-16/"
+  },
+  {
    "date": "2026-12-15",
    "organisation_system": "VMware vCenter (CVE-2026-123903)",
    "type": "vulnerability",
@@ -4446,6 +4482,66 @@
    "evidence": "confirmed",
    "source_url": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
    "second_source_url": "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+  },
+  {
+   "date": "2026-12-15",
+   "organisation_system": "Trend Micro (partner portal)",
+   "type": "breach",
+   "what_happened": "Trend Micro said on 15 December 2026 that information from its corporate partner portal leaked from one IIS server while attacks using the NemesIIS flaw were under way. The leaked fields are the registrant's name, company name, email, username and portal login password. It said it reset those passwords and had not confirmed an unauthorised login with the leaked information. It also said more than 50,000 assets in the group could be reached by the published attack method. That figure is not a count of people. Products, services and contracts were not affected. The notice does not say how many partners were affected or on which day the server was breached.",
+   "impact": "Passwords reset. Partners are being contacted one by one. No count of people.",
+   "cause": "Exploitation of NemesIIS, CVE-2026-142748, on one IIS server used for the Japan partner portal.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
+   "second_source_url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+  },
+  {
+   "date": "2026-12-16",
+   "organisation_system": "OMEGA (online store)",
+   "type": "breach",
+   "what_happened": "OMEGA told affected customers, in a notice reported by BleepingComputer on 16 December 2026, that unauthorised parties exploited a vulnerability in a module connecting its online store to payment providers. The data is tied to orders from 2017 to 2021 and includes first and last names, email addresses, telephone numbers and purchase amounts. OMEGA said card details, bank information and passwords were not taken. It shut the store and fixed the flaw. The notice, as reported, does not say how many customers or on which day the access happened.",
+   "impact": "No customer count. The main risk OMEGA named is phishing.",
+   "cause": "A vulnerability in a third-party module between the store and payment providers. OMEGA has not named the module.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+   "second_source_url": "https://www.techradar.com/pro/security/luxury-watch-brand-omega-hit-by-data-breach-says-customers-information-could-be-affected"
+  },
+  {
+   "date": "2026-12-16",
+   "organisation_system": "Origin Energy (customer portal)",
+   "type": "breach",
+   "what_happened": "Origin Energy said on 16 December 2026 that ongoing security testing found unauthorised access to its online customer portal, separate from the 1Bill incident. It said it believes the information includes names, addresses and telephone numbers, and that it has not yet counted the customers. Frank Calabria, the chief executive, apologised. Customers can keep using the portal.",
+   "impact": "No customer count yet. The portal stayed open.",
+   "cause": "Unauthorised access found during security testing. Origin said it has identified how the system was reached and has secured it.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://esdnews.com.au/origin-energy-investigating-new-cybersecurity-incident/",
+   "second_source_url": "https://www.reuters.com/business/energy/australias-origin-energy-probes-second-cybersecurity-incident-week-2026-12-16/"
+  },
+  {
+   "date": "2026-12-16",
+   "organisation_system": "Resy",
+   "type": "outage",
+   "what_happened": "Resy said on its own site that services were restored on 17 December 2026 after an unexpected disruption on 16 December, and that restaurants again had ResyOS and diners could book. The Boston Globe and Bloomberg quoted Resy saying that early on 16 December it detected suspicious activity and took steps to protect customers, which took the app, the website and ResyOS offline. Resy's restoration post does not say that customer data was taken.",
+   "impact": "The booking service was down for most of 16 December. Resy has not given a count of diners or restaurants affected, and has not said data was copied.",
+   "cause": "Not stated. Resy called it suspicious activity in statements quoted by the press, and an unexpected disruption in its own restoration post.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://blog.resy.com/newsroom/resy-service-update/",
+   "second_source_url": "https://www.bostonglobe.com/2026/12/16/business/resy-outage-service-interruption/"
+  },
+  {
+   "date": "2026-12-16",
+   "organisation_system": "Vodafone Ziggo (Frontwave)",
+   "type": "breach",
+   "what_happened": "Vodafone Ziggo said on 16 December 2026 that a cyberattack on Frontwave, the company that issues its vouchers, leaked data on about 148,000 customers and employees. It said names and email addresses were leaked, and in some cases mobile numbers, customer numbers and voucher details. It said passwords, bank details and addresses were not leaked. It reported the leak to the Dutch data protection authority and paused redemption of vouchers from that partner.",
+   "impact": "About 148,000 customers and employees. Vodafone Ziggo is contacting them. Frontwave did not comment to NOS.",
+   "cause": "A cyberattack on the voucher partner Frontwave. Vodafone Ziggo's own network is not described as breached. The entry method at Frontwave is not stated.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval",
+   "second_source_url": "https://www.telegraaf.nl/financieel/gegevens-van-bijna-150-000-klanten-vodafoneziggo-buitgemaakt-na-cyberaanval/166252521.html"
   }
  ]
 }
