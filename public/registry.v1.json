@@ -1,14 +1,14 @@
 {
  "schema": "incident-registry/v1",
- "data_version": "20261218",
- "as_of": "2026-12-18",
+ "data_version": "20261219",
+ "as_of": "2026-12-19",
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 365,
+  "cases": 366,
   "milestones": 10,
   "by_role": {
-   "none": 233,
+   "none": 234,
    "ai_direct": 58,
    "ai_around": 39,
    "ai_found": 35
@@ -4494,6 +4494,18 @@
    "evidence": "confirmed",
    "source_url": "https://www.trendmicro.com/ja_jp/about/announce/announces-20261215-01.html",
    "second_source_url": "https://www.securityweek.com/trend-micro-hacked-via-nemesiis-vulnerability/"
+  },
+  {
+   "date": "2026-12-15",
+   "organisation_system": "Oracle Database (Oracle24Shell)",
+   "type": "vulnerability",
+   "what_happened": "Oracle's December 2026 patch, released on 15 December, fixes CVE-2026-127507 in XML Database. Oracle rates it 9.8 and says an unauthenticated attacker on the network can take over XML Database. The supported versions are 19.3 to 19.32, 21.3 to 21.24 and 23.4.0 to 23.26.3. Xint, which found the flaw and named it Oracle24Shell, said the same code was present from the 2002 release and that on Database Free 23.26.3 it could run commands as the oracle operating-system account without a database password. The same flaw is also called Oracle2Shell. Checked on 19 December 2026, it is not in CISA's known-exploited catalog, and the pages read do not report a confirmed attack on a customer.",
+   "impact": "No victim count. Fixes are 19.33, 23.26.4, and the December patch for 21c. Client-only installs are not affected. Public exploit code exists.",
+   "cause": "A flaw in how XML Database reads an authentication header, present since 2002. Oracle patched it on 15 December 2026.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.oracle.com/security-alerts/cspudec2026.html",
+   "second_source_url": "https://xint.io/blog/oracle24shell-remote-code-execution"
   },
   {
    "date": "2026-12-16",
