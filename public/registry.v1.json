@@ -5,10 +5,10 @@
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 366,
+  "cases": 367,
   "milestones": 10,
   "by_role": {
-   "none": 234,
+   "none": 235,
    "ai_direct": 58,
    "ai_around": 39,
    "ai_found": 35
@@ -4554,6 +4554,18 @@
    "evidence": "confirmed",
    "source_url": "https://nos.nl/artikel/2644175-gegevens-van-148-000-klanten-vodafoneziggo-op-straat-na-cyberaanval",
    "second_source_url": "https://www.telegraaf.nl/financieel/gegevens-van-bijna-150-000-klanten-vodafoneziggo-buitgemaakt-na-cyberaanval/166252521.html"
+  },
+  {
+   "date": "2026-12-17",
+   "organisation_system": "Orlen",
+   "type": "attack",
+   "what_happened": "Orlen said on 17 December 2026 that a cyberattack forced its Plock refinery to disconnect from group IT systems and halted gas trading on the Polish power exchange. A spokesperson told Reuters the refinery kept working and that the attack was likely from the east.",
+   "impact": "Card payments at some stations were disrupted. Poland's digital affairs minister said about 50 stations were affected and that some systems were switched off as a precaution. Orlen's Czech unit said wholesale fuel orders were restricted for a time. Reuters, citing PAP, said stations in Lithuania were also affected.",
+   "cause": "Not stated. Orlen has not described how the attackers got in.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/",
+   "second_source_url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33185968,kilkadziesiat-stacji-orlenu-dotknietych-cyberatakiem-gawkowski.html"
   }
  ]
 }
