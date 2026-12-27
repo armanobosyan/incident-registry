@@ -2,7 +2,7 @@
 
 Large failures of computer systems since 1995, and what AI had to do with each one: outages, breaches, attacks, supply-chain compromises and vulnerabilities, with ten milestones for context.
 
-It is the data behind the article [The bigger the system, the harder it falls](https://sugra.systems/blog/how-big-systems-fail). The article's appendix is built from `public/registry.v1.json` in this repository every time the blog is built, so a case added here appears there with the next build.
+Every case is listed, newest first and with filters, on [Latest IT outages and cyberattacks](https://sugra.systems/blog/latest-it-outages-and-cyberattacks). The article behind it is [IT outages, flaws and cyberattacks since 1995](https://sugra.systems/blog/how-big-systems-fail). The list is built from `public/registry.v1.json` in this repository every time the blog is built, so a case added here appears there with the next build.
 
 ## What is here
 
