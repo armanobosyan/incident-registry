@@ -1,16 +1,16 @@
 {
  "schema": "incident-registry/v1",
- "data_version": "20261219",
- "as_of": "2026-12-19",
+ "data_version": "20261227",
+ "as_of": "2026-12-27",
  "source": "https://github.com/armanobosyan/incident-registry",
  "licence": "CC BY 4.0",
  "counts": {
-  "cases": 367,
+  "cases": 385,
   "milestones": 10,
   "by_role": {
-   "none": 235,
-   "ai_direct": 58,
-   "ai_around": 39,
+   "none": 248,
+   "ai_direct": 60,
+   "ai_around": 42,
    "ai_found": 35
   }
  },
@@ -4256,6 +4256,18 @@
    "second_source_url": "https://www.ekathimerini.com/in-depth/society-in-depth/1323707/official-says-cyberattack-alarm-not-yet-over/"
   },
   {
+   "date": "2026-12-07",
+   "organisation_system": "US state unemployment insurance systems (Kansas, Maryland and others)",
+   "type": "attack",
+   "what_happened": "The Kansas Department of Labor said its staff found suspicious activity on 7 December 2026 in the unemployment insurance system run by a third-party vendor and shut public access on 8 December. On 21 December it said it had been targeted along with over 30 other states and confirmed that an AI agent had accessed and taken some personal information.",
+   "impact": "Kansas said the data may include names, dates of birth, contact details, Social Security numbers or banking details of claimants from 1 July 2018 to 9 December 2026, and its governor declared a disaster emergency. Maryland's governor declared a state of emergency on 11 December over what he called coordinated AI-driven cybersecurity incidents, and the state's unemployment system stayed offline.",
+   "cause": "An AI agent accessed the system, per the Kansas Department of Labor. Neither state described the entry point or named the attackers.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://content.govdelivery.com/accounts/KSOG/bulletins/4373616",
+   "second_source_url": "https://governor.maryland.gov/news/press-releases/governor-moore-declares-state-emergency-protect-marylanders-against-recent-ai-driven-cyber-inc"
+  },
+  {
    "date": "2026-12-08",
    "organisation_system": "Australia Post",
    "type": "breach",
@@ -4271,13 +4283,13 @@
    "date": "2026-12-08",
    "organisation_system": "Woolworths (online shopping)",
    "type": "outage",
-   "what_happened": "Woolworths shut online shopping after further unauthorised activity. On 14 December it said stores were open and online shopping was still closed.",
+   "what_happened": "Woolworths shut online shopping after further unauthorised activity. On 14 December it said stores were open and online shopping was still closed. On 16 December its chief executive said online services would not be restored until the new year.",
    "impact": "From 8 to 13 December group sales were down about 180 million Australian dollars, about 140 million of that in Australian food. Online shopping, Big W, Milkrun, Everyday Rewards and BWS were affected. The largest supply gaps were in South East Queensland, Adelaide and metropolitan Melbourne.",
    "cause": "The company described further unauthorised activity by criminals. It did not describe the entry point.",
    "ai_link": "none",
    "evidence": "confirmed",
    "source_url": "https://www.listcorp.com/asx/wow/woolworths-group/news/further-update-on-criminal-cyber-incidents-3451283.html",
-   "second_source_url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o"
+   "second_source_url": "https://woolworthsgroup.com.au/au/en/our-newsroom/media-releases/latest-news/2026/ASX-annoucement-Woolworths-Group-provides-further-update-on-criminal-cyber-incidents.html"
   },
   {
    "date": "2026-12-09",
@@ -4436,6 +4448,18 @@
    "second_source_url": "https://www.straitstimes.com/singapore/swee-lee-hit-by-data-breach-says-no-indication-customers-payment-details-were-compromised"
   },
   {
+   "date": "2026-12-13",
+   "organisation_system": "City of Omaha and Douglas County (Nebraska)",
+   "type": "attack",
+   "what_happened": "A cyberattack on 13 December 2026 took down the IT network that Omaha and Douglas County share. On 22 December Mayor John Ewing Jr. and county board chairman Roger Garcia said it was a ransomware attack and that data was stolen.",
+   "impact": "Government internet, phone and police systems went down. Public offices reopened with limited services, and the officials said services would come back in stages. No count of affected people was given.",
+   "cause": "Ransomware, per the mayor and the county board chairman. The chief information officer of the shared IT agency said the attackers used a critical flaw in a Microsoft framework, known as NemesIIS.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://wowt.com/2026/12/22/cyberattack-omaha-douglas-county-was-ransomware-attack-officials-say/",
+   "second_source_url": "https://therecord.media/omaha-cyberattack-ransomware-nebraska"
+  },
+  {
    "date": "2026-12-14",
    "organisation_system": "Meta (Instagram, Facebook, WhatsApp)",
    "type": "outage",
@@ -4556,16 +4580,208 @@
    "second_source_url": "https://www.telegraaf.nl/financieel/gegevens-van-bijna-150-000-klanten-vodafoneziggo-buitgemaakt-na-cyberaanval/166252521.html"
   },
   {
+   "date": "2026-12-16",
+   "organisation_system": "Erie Indemnity",
+   "type": "breach",
+   "what_happened": "Erie Indemnity said in a filing with the US Securities and Exchange Commission on 21 December 2026 that it identified a cybersecurity incident on or around 16 December and that an unauthorised third party had accessed and exfiltrated certain company information.",
+   "impact": "Erie said the data included policy and claims information and that the full scope, nature and impact were not yet known. Its website said online account services and the mobile app were temporarily unavailable. No count of affected people was given.",
+   "cause": "Not stated. Erie described an unauthorised third-party threat actor and did not say how it got in.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.sec.gov/Archives/edgar/data/0000922621/000162828026080658/erie-20261216.htm",
+   "second_source_url": "https://www.businessinsurance.com/erie-indemnity-says-breach-may-have-compromised-customer-data/"
+  },
+  {
    "date": "2026-12-17",
    "organisation_system": "Orlen",
    "type": "attack",
    "what_happened": "Orlen said on 17 December 2026 that a cyberattack forced its Plock refinery to disconnect from group IT systems and halted gas trading on the Polish power exchange. A spokesperson told Reuters the refinery kept working and that the attack was likely from the east.",
-   "impact": "Card payments at some stations were disrupted. Poland's digital affairs minister said about 50 stations were affected and that some systems were switched off as a precaution. Orlen's Czech unit said wholesale fuel orders were restricted for a time. Reuters, citing PAP, said stations in Lithuania were also affected.",
-   "cause": "Not stated. Orlen has not described how the attackers got in.",
+   "impact": "Card payments at some stations were disrupted. Poland's digital affairs minister said some systems were switched off as a precaution. Orlen's Czech unit said wholesale fuel orders were restricted for a time, and its Lithuanian unit closed all 30 of its stations there, according to local media.",
+   "cause": "Ransomware, Poland's digital affairs minister Krzysztof Gawkowski said on 18 December. He did not say whether a ransom was demanded, and Orlen has not described how the attackers got in.",
    "ai_link": "none",
    "evidence": "confirmed",
    "source_url": "https://www.reuters.com/business/energy/polands-orlen-confirms-cyberattack-halts-gas-trading-exchange-2026-12-17/",
-   "second_source_url": "https://wiadomosci.gazeta.pl/polityka/7,198012,33185968,kilkadziesiat-stacji-orlenu-dotknietych-cyberatakiem-gawkowski.html"
+   "second_source_url": "https://therecord.media/poland-orlen-tauron-cyber-incidents-disruptions"
+  },
+  {
+   "date": "2026-12-17",
+   "organisation_system": "Tauron (TAURON Sprzedaz and TAURON Sprzedaz GZE)",
+   "type": "breach",
+   "what_happened": "Tauron said on 17 December 2026 that customer data of its two sales companies may have been taken without authorisation. In a later email to customers it said it had been the victim of a cyberattack that breached the confidentiality of personal data.",
+   "impact": "Tauron said the data included names, PESEL national ID numbers, customer numbers, addresses, phone numbers, email addresses, the individual bank account numbers customers pay into, amounts due and meter readings, but not passwords. Payments in the Moj TAURON app were switched off and customers were urged to block their PESEL numbers. No count was given.",
+   "cause": "A cyberattack, per Tauron. It did not describe the entry point.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://media.tauron.pl/pr/881766/informacja-dotyczaca-incydentu-bezpieczenstwa-danych-w-tauron-sprzedaz-i-tauron-sprzedaz-gze",
+   "second_source_url": "https://www.money.pl/gospodarka/wielki-wyciek-danych-tauron-pisze-do-klientow-co-moze-sie-stac-7364985477421472a.html"
+  },
+  {
+   "date": "2026-12-17",
+   "organisation_system": "ServiceNow AI Platform (CVE-2026-138442)",
+   "type": "vulnerability",
+   "what_happened": "ServiceNow said on 17 December 2026 that it had fixed a sandbox escape in the ServiceNow AI Platform that let an unauthenticated user bypass script sandbox restrictions and run arbitrary code on an instance. CISA added the flaw to its Known Exploited Vulnerabilities catalog on 22 December.",
+   "impact": "ServiceNow said it detected limited exploitation before the fix and notified affected customers directly. It updated hosted instances and gave the update to partners and self-hosted customers.",
+   "cause": "Unsafe reflection, per CISA: input from outside selects the classes or code that run.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.cve.org/CVERecord?id=CVE-2026-138442",
+   "second_source_url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "date": "2026-12-18",
+   "organisation_system": "KFC Japan (KFC app)",
+   "type": "breach",
+   "what_happened": "KFC Japan said a third party gained unauthorised access on 18 December 2026 to a cloud data analytics service run by an outside vendor, and that it found on 19 December that data had been extracted.",
+   "impact": "KFC Japan said the data of up to about 17.45 million KFC app members may be affected and that the figure was not final. The data included member numbers, names, phone numbers, dates of birth, some email addresses, and KFC prepaid card numbers and PINs. It said it holds no credit card data and stopped some prepaid card functions.",
+   "cause": "Unauthorised access to an outside vendor's cloud data analytics service, per KFC Japan. It did not describe the entry point.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.kfc.co.jp/notices/5fVyQ8CSOOJSgO4T7r2qVP",
+   "second_source_url": "https://www.itmedia.co.jp/news/article/2612/24/2000004360/"
+  },
+  {
+   "date": "2026-12-19",
+   "organisation_system": "Japan Digital Agency (Mynaportal online applications)",
+   "type": "breach",
+   "what_happened": "Japan's Digital Agency said it detected unauthorised access on 19 December 2026 to the online application system linked to the Mynaportal government portal and to the one-stop service for company formation, and stopped both services the same day. On 25 December it said personal data had been affected.",
+   "impact": "The agency said about 300,000 people's names, addresses and other details were affected, including 9,000 My Number identification numbers and 11,000 bank account numbers, and that the figures may change. Online applications had to be made at municipal offices instead, and the agency aimed to restore the services in January.",
+   "cause": "Unauthorised access, per the agency. It did not describe the entry point.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://digital.go.jp/press/20261225_01",
+   "second_source_url": "https://atmarkit.itmedia.co.jp/ait/spv/2612/22/news082.html"
+  },
+  {
+   "date": "2026-12-20",
+   "organisation_system": "OpenAI (several APIs)",
+   "type": "outage",
+   "what_happened": "OpenAI reported elevated errors and latency across several APIs. Live session creation, Realtime call creation and some Moderations API requests failed, and some Embeddings and Chat Completions requests were slow.",
+   "impact": "OpenAI applied a mitigation 15 minutes after its first update. Duration about 2 hours 40 minutes from the first update to resolution, per the status page. No user counts given.",
+   "cause": "Not stated.",
+   "ai_link": "ai_around",
+   "evidence": "confirmed",
+   "source_url": "https://status.openai.com/incidents/01MA8FJX2WRMQ34T4AB3ATABZZ",
+   "second_source_url": ""
+  },
+  {
+   "date": "2026-12-20",
+   "organisation_system": "State of Wyoming (state web servers)",
+   "type": "attack",
+   "what_happened": "Governor Mark Gordon said the State of Wyoming detected unauthorised activity on a group of state web servers early on 20 December 2026 and took the servers offline.",
+   "impact": "The Governor's website and several Secretary of State online services were unavailable. The governor said there was no indication that personal information was taken.",
+   "cause": "Not stated. The state did not describe how the servers were reached.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://content.govdelivery.com/accounts/WYGOV/bulletins/43719bf",
+   "second_source_url": "https://cowboystatedaily.com/2026/12/20/wyoming-state-systems-target-of-second-cyberattack-in-less-than-two-weeks/"
+  },
+  {
+   "date": "2026-12-21",
+   "organisation_system": "Apple iOS and iPadOS (CVE-2026-145459)",
+   "type": "vulnerability",
+   "what_happened": "Apple released iOS and iPadOS 27.3.1 on 21 December 2026 to fix a flaw in which processing a maliciously crafted SQLite database may lead to arbitrary code execution. Apple said it was aware of a report that the flaw may have been exploited in an extremely sophisticated attack against specific targeted individuals on versions before iOS 27.3.",
+   "impact": "CISA added the flaw to its Known Exploited Vulnerabilities catalog on 22 December. Apple gave no count of targeted people.",
+   "cause": "A SQL injection flaw in MobileBackup, per CISA. Apple fixed it by restricting the folders where SQLite databases are processed during backup and credited researchers from OpenAI and Citizen Lab.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://support.apple.com/en-us/150281",
+   "second_source_url": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "date": "2026-12-21",
+   "organisation_system": "Orlando Health",
+   "type": "attack",
+   "what_happened": "Orlando Health said on 23 December 2026 that it had experienced a cyber event affecting several electronic systems and phone lines. On 24 December it said it had taken systems offline as a precaution and was actively defending select systems against Artex, which it called an AI-enabled hacking tool.",
+   "impact": "Spectrum News reported that staff worked on paper without the electronic health record and that the MyChart patient portal was restored only in part. Orlando Health did not say that patient data was taken.",
+   "cause": "Orlando Health named Artex, an AI-enabled hacking tool, as what it was defending against. It did not describe how the attackers got in.",
+   "ai_link": "ai_direct",
+   "evidence": "confirmed",
+   "source_url": "https://mynews13.com/fl/orlando/news/2026/12/25/orlando-health-confirms-it-defended-against-cyberattack",
+   "second_source_url": "https://mynews13.com/fl/orlando/news/2026/12/23/orlando-health-offers-few-answers-as-cyber-event-stretches-into-third-day"
+  },
+  {
+   "date": "2026-12-22",
+   "organisation_system": "Xbox (online services)",
+   "type": "outage",
+   "what_happened": "Xbox players could not sign in or play most online games for several hours on 22 December 2026. Xbox CTO Scott Van Vliet said some of the cloud servers that run Xbox services fell out of sync with each other.",
+   "impact": "The Xbox status page said players might not be able to sign in or stay signed in, and that features that need sign-in, like most games, apps and social activity, would not be available. Engadget reported the issue was detected at 5:30 AM ET; the CTO said later that day that services were back to normal.",
+   "cause": "Cloud servers that run Xbox services fell out of sync with each other, per Xbox's CTO.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year",
+   "second_source_url": "https://www.engadget.com/2353777/xbox-outage-december-2026/"
+  },
+  {
+   "date": "2026-12-22",
+   "organisation_system": "Six Apart Movable Type",
+   "type": "vulnerability",
+   "what_happened": "Six Apart said on 22 December 2026 that it had fixed four flaws in Movable Type, including a remote code execution flaw in its listing framework (CVE-2026-139968) and an information leak in the Data API (CVE-2026-144980). It said it had already seen attacks on CVE-2026-144980, and on 24 December added that attacks on CVE-2026-139968 had also been seen.",
+   "impact": "All versions from 5.1, including end-of-life versions, were affected; the fixes came in 9.3.3, 9.0.13 and 8.8.9. CISA added CVE-2026-144980 and an earlier Movable Type command injection flaw, CVE-2026-125615, to its Known Exploited Vulnerabilities catalog on 23 December.",
+   "cause": "Flaws in Movable Type's listing framework and Data API, per Six Apart.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.sixapart.jp/movabletype/news/2026/12/22-1100.html",
+   "second_source_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
+  },
+  {
+   "date": "2026-12-22",
+   "organisation_system": "PyMilvus (PyPI package 3.0.6)",
+   "type": "supply_chain",
+   "what_happened": "A malicious version 3.0.6 of PyMilvus, the Python SDK for the Milvus vector database, was published to PyPI through the project's own release pipeline by its automation account. It carried a credential stealer aimed at environment variables and at cloud, Git, shell and AI coding tool credentials.",
+   "impact": "PyPI removed the release about half an hour after it was published, per StepSecurity, which said that as shipped the stealer failed before sending anything. The maintainers rotated the automation account's credentials, made PyPI releases need a maintainer's approval and published 3.0.7.",
+   "cause": "The release came from the project's automation account through its release pipeline. How the account was compromised was not stated.",
+   "ai_link": "ai_around",
+   "evidence": "confirmed",
+   "source_url": "https://stepsecurity.io/blog/pymilvus-compromised-pypi-3-0-6-credential-stealer",
+   "second_source_url": "https://github.com/milvus-io/pymilvus/issues/4037"
+  },
+  {
+   "date": "2026-12-22",
+   "organisation_system": "NHG Health (Singapore)",
+   "type": "breach",
+   "what_happened": "NHG Health and Synapxe, the public healthcare IT agency, said attackers got into NHG Health's customer relationship management system three times in August and September 2026. Synapxe discovered the intrusions on 22 December.",
+   "impact": "The data of 1.1 million people was accessed: names, contact details, NRIC numbers, ages and administrative codes for chronic conditions. Health Minister Ong Ye Kung said health and financial records were not accessed and that there was no evidence the data was tampered with, downloaded or exfiltrated.",
+   "cause": "An internet-facing feedback survey app and a misused session key, per NHG Health and Synapxe. The health minister said it may have been another opportunistic attack using AI tools to exploit vulnerabilities.",
+   "ai_link": "ai_around",
+   "evidence": "confirmed",
+   "source_url": "https://www.nhghealth.com.sg/news/CybersecurityIncidentInvolvingCustomerRelationshipManagementSystem",
+   "second_source_url": "https://mothership.sg/2026/12/nhg-health-customer-service-data-intrusion/"
+  },
+  {
+   "date": "2026-12-22",
+   "organisation_system": "Fidelity International (UK Personal Investing)",
+   "type": "breach",
+   "what_happened": "Fidelity International told UK Personal Investing customers that an unauthorised third party had obtained some of their personal data through a platform used to email customers, separate from its investment platforms, and that the access had been removed.",
+   "impact": "Fidelity said names, email addresses, dates of birth and postcodes of some customers were taken. It gave no count.",
+   "cause": "Unauthorised access to a platform used to email customers, per Fidelity. It did not name the platform.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.fidelity.co.uk/customer-communication/",
+   "second_source_url": "https://therecord.media/fidelity-uk-investment-platform-data-breach"
+  },
+  {
+   "date": "2026-12-22",
+   "organisation_system": "UK Labour Party",
+   "type": "breach",
+   "what_happened": "The Labour Party said earlier in December that it was investigating a cyber incident affecting some of its systems and took its digital campaigning and membership tools offline. On 22 December it emailed members that some data on other party systems had been accessed, including a limited amount of personal data.",
+   "impact": "Labour said its main membership and donation systems were not accessed, that it had reported the incident to the National Cyber Security Centre, the Information Commissioner's Office and the police, and that it would write to those affected in January. It gave no count.",
+   "cause": "Not stated.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://therecord.media/uk-labor-party-data-breach",
+   "second_source_url": "https://therecord.media/uk-labour-party-cyberattack"
+  },
+  {
+   "date": "2026-12-23",
+   "organisation_system": "Quantum CatDV Server",
+   "type": "vulnerability",
+   "what_happened": "CISA added two Quantum CatDV Server flaws to its Known Exploited Vulnerabilities catalog on 23 December 2026 (CVE-2026-156441 and CVE-2026-156442). Quantum said attackers created unauthorised administrator accounts and then used reporting features to write files.",
+   "impact": "Quantum said it had observed exploitation against a single customer environment. It fixed the flaws in CatDV 10.8.1, released on 4 December 2026.",
+   "cause": "Missing authentication for a critical function, which let a remote attacker create an administrator account, and an SQL injection flaw, per CISA.",
+   "ai_link": "none",
+   "evidence": "confirmed",
+   "source_url": "https://www.quantum.com/en/service-support/security-bulletins/december-2026-zero-day-catdv-vulnerability",
+   "second_source_url": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog"
   }
  ]
 }
